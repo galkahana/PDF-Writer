@@ -457,7 +457,7 @@ unsigned long TrueTypeEmbeddedFontWriter::GetCheckSum(LongFilePositionType inOff
 														unsigned long inLength)
 {
 	unsigned long sum = 0L;
-	unsigned long endPosition = (unsigned long)(inOffset +((inLength+3) & ~3) / 4);
+	unsigned long endPosition = (unsigned long)(inOffset +((inLength+3) & ~3));
 	unsigned long position = (unsigned long)inOffset;
 	unsigned long value;
 
